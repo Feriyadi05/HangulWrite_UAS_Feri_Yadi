@@ -1,0 +1,44 @@
+[
+  {
+    "id_pelajaran": 1,
+    "kelompok": "vokal",
+    "judul": "Mengenal Hangul",
+    "urutan": 1,
+    "jumlah_tahap": 1
+  },
+  {
+    "id_pelajaran": 2,
+    "kelompok": "vokal",
+    "judul": "Vokal pertama",
+    "urutan": 2,
+    "jumlah_tahap": 3
+  },
+  {
+    "id_pelajaran": 3,
+    "kelompok": "vokal",
+    "judul": "Vokal berikutnya",
+    "urutan": 3,
+    "jumlah_tahap": 3
+  },
+  {
+    "id_pelajaran": 4,
+    "kelompok": "konsonan",
+    "judul": "Konsonan dasar",
+    "urutan": 4,
+    "jumlah_tahap": 4
+  },
+  {
+    "id_pelajaran": 5,
+    "kelompok": "angka_sino",
+    "judul": "Angka Sino-Korea 1-10",
+    "urutan": 5,
+    "jumlah_tahap": 2
+  },
+  {
+    "id_pelajaran": 6,
+    "kelompok": "angka_asli",
+    "judul": "Angka asli Korea 1-10",
+    "urutan": 6,
+    "jumlah_tahap": 2
+  }
+]

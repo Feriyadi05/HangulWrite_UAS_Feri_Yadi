@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="hangul_dark">#145B50</color>
+    <color name="hangul_lime">#D4EC9A</color>
+    <color name="hangul_cream">#F7F5EE</color>
+    <color name="hangul_ink">#12332D</color>
+    <color name="hangul_peach">#FBE4D8</color>
+    <color name="hangul_muted">#5E726C</color>
+</resources>

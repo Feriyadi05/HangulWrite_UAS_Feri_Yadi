@@ -1,0 +1,202 @@
+[
+  {
+    "id_materi": 101,
+    "id_pelajaran": 5,
+    "kategori": "angka",
+    "judul": "Angka 1 Sino-Korea",
+    "karakter": "일",
+    "pelafalan": "il",
+    "arti": "1",
+    "urutan_goresan": "Ikuti contoh urutan goresan"
+  },
+  {
+    "id_materi": 102,
+    "id_pelajaran": 5,
+    "kategori": "angka",
+    "judul": "Angka 2 Sino-Korea",
+    "karakter": "이",
+    "pelafalan": "i",
+    "arti": "2",
+    "urutan_goresan": "Ikuti contoh urutan goresan"
+  },
+  {
+    "id_materi": 103,
+    "id_pelajaran": 5,
+    "kategori": "angka",
+    "judul": "Angka 3 Sino-Korea",
+    "karakter": "삼",
+    "pelafalan": "sam",
+    "arti": "3",
+    "urutan_goresan": "Ikuti contoh urutan goresan"
+  },
+  {
+    "id_materi": 104,
+    "id_pelajaran": 5,
+    "kategori": "angka",
+    "judul": "Angka 4 Sino-Korea",
+    "karakter": "사",
+    "pelafalan": "sa",
+    "arti": "4",
+    "urutan_goresan": "Ikuti contoh urutan goresan"
+  },
+  {
+    "id_materi": 105,
+    "id_pelajaran": 5,
+    "kategori": "angka",
+    "judul": "Angka 5 Sino-Korea",
+    "karakter": "오",
+    "pelafalan": "o",
+    "arti": "5",
+    "urutan_goresan": "Ikuti contoh urutan goresan"
+  },
+  {
+    "id_materi": 106,
+    "id_pelajaran": 5,
+    "kategori": "angka",
+    "judul": "Angka 6 Sino-Korea",
+    "karakter": "육",
+    "pelafalan": "yuk",
+    "arti": "6",
+    "urutan_goresan": "Ikuti contoh urutan goresan"
+  },
+  {
+    "id_materi": 107,
+    "id_pelajaran": 5,
+    "kategori": "angka",
+    "judul": "Angka 7 Sino-Korea",
+    "karakter": "칠",
+    "pelafalan": "chil",
+    "arti": "7",
+    "urutan_goresan": "Ikuti contoh urutan goresan"
+  },
+  {
+    "id_materi": 108,
+    "id_pelajaran": 5,
+    "kategori": "angka",
+    "judul": "Angka 8 Sino-Korea",
+    "karakter": "팔",
+    "pelafalan": "pal",
+    "arti": "8",
+    "urutan_goresan": "Ikuti contoh urutan goresan"
+  },
+  {
+    "id_materi": 109,
+    "id_pelajaran": 5,
+    "kategori": "angka",
+    "judul": "Angka 9 Sino-Korea",
+    "karakter": "구",
+    "pelafalan": "gu",
+    "arti": "9",
+    "urutan_goresan": "Ikuti contoh urutan goresan"
+  },
+  {
+    "id_materi": 110,
+    "id_pelajaran": 5,
+    "kategori": "angka",
+    "judul": "Angka 10 Sino-Korea",
+    "karakter": "십",
+    "pelafalan": "sip",
+    "arti": "10",
+    "urutan_goresan": "Ikuti contoh urutan goresan"
+  },
+  {
+    "id_materi": 201,
+    "id_pelajaran": 6,
+    "kategori": "angka",
+    "judul": "Angka 1 asli Korea",
+    "karakter": "하나",
+    "pelafalan": "hana",
+    "arti": "1",
+    "urutan_goresan": "Ikuti contoh urutan goresan"
+  },
+  {
+    "id_materi": 202,
+    "id_pelajaran": 6,
+    "kategori": "angka",
+    "judul": "Angka 2 asli Korea",
+    "karakter": "둘",
+    "pelafalan": "dul",
+    "arti": "2",
+    "urutan_goresan": "Ikuti contoh urutan goresan"
+  },
+  {
+    "id_materi": 203,
+    "id_pelajaran": 6,
+    "kategori": "angka",
+    "judul": "Angka 3 asli Korea",
+    "karakter": "셋",
+    "pelafalan": "set",
+    "arti": "3",
+    "urutan_goresan": "Ikuti contoh urutan goresan"
+  },
+  {
+    "id_materi": 204,
+    "id_pelajaran": 6,
+    "kategori": "angka",
+    "judul": "Angka 4 asli Korea",
+    "karakter": "넷",
+    "pelafalan": "net",
+    "arti": "4",
+    "urutan_goresan": "Ikuti contoh urutan goresan"
+  },
+  {
+    "id_materi": 205,
+    "id_pelajaran": 6,
+    "kategori": "angka",
+    "judul": "Angka 5 asli Korea",
+    "karakter": "다섯",
+    "pelafalan": "daseot",
+    "arti": "5",
+    "urutan_goresan": "Ikuti contoh urutan goresan"
+  },
+  {
+    "id_materi": 206,
+    "id_pelajaran": 6,
+    "kategori": "angka",
+    "judul": "Angka 6 asli Korea",
+    "karakter": "여섯",
+    "pelafalan": "yeoseot",
+    "arti": "6",
+    "urutan_goresan": "Ikuti contoh urutan goresan"
+  },
+  {
+    "id_materi": 207,
+    "id_pelajaran": 6,
+    "kategori": "angka",
+    "judul": "Angka 7 asli Korea",
+    "karakter": "일곱",
+    "pelafalan": "ilgop",
+    "arti": "7",
+    "urutan_goresan": "Ikuti contoh urutan goresan"
+  },
+  {
+    "id_materi": 208,
+    "id_pelajaran": 6,
+    "kategori": "angka",
+    "judul": "Angka 8 asli Korea",
+    "karakter": "여덟",
+    "pelafalan": "yeodeol",
+    "arti": "8",
+    "urutan_goresan": "Ikuti contoh urutan goresan"
+  },
+  {
+    "id_materi": 209,
+    "id_pelajaran": 6,
+    "kategori": "angka",
+    "judul": "Angka 9 asli Korea",
+    "karakter": "아홉",
+    "pelafalan": "ahop",
+    "arti": "9",
+    "urutan_goresan": "Ikuti contoh urutan goresan"
+  },
+  {
+    "id_materi": 210,
+    "id_pelajaran": 6,
+    "kategori": "angka",
+    "judul": "Angka 10 asli Korea",
+    "karakter": "열",
+    "pelafalan": "yeol",
+    "arti": "10",
+    "urutan_goresan": "Ikuti contoh urutan goresan"
+  }
+]

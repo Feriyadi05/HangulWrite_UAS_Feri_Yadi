@@ -1,0 +1,242 @@
+[
+  {
+    "id_materi": 1,
+    "id_pelajaran": 2,
+    "kategori": "huruf",
+    "judul": "Vokal A",
+    "karakter": "ㅏ",
+    "pelafalan": "a",
+    "arti": "Vokal dasar, seperti 'a' pada 'api'",
+    "urutan_goresan": "Ikuti contoh urutan goresan"
+  },
+  {
+    "id_materi": 2,
+    "id_pelajaran": 2,
+    "kategori": "huruf",
+    "judul": "Vokal YA",
+    "karakter": "ㅑ",
+    "pelafalan": "ya",
+    "arti": "Vokal dasar, seperti 'ya'",
+    "urutan_goresan": "Ikuti contoh urutan goresan"
+  },
+  {
+    "id_materi": 3,
+    "id_pelajaran": 2,
+    "kategori": "huruf",
+    "judul": "Vokal EO",
+    "karakter": "ㅓ",
+    "pelafalan": "eo",
+    "arti": "Vokal dasar, seperti 'o' terbuka pada 'bola'",
+    "urutan_goresan": "Ikuti contoh urutan goresan"
+  },
+  {
+    "id_materi": 4,
+    "id_pelajaran": 2,
+    "kategori": "huruf",
+    "judul": "Vokal YEO",
+    "karakter": "ㅕ",
+    "pelafalan": "yeo",
+    "arti": "Vokal dasar, seperti 'yo' terbuka",
+    "urutan_goresan": "Ikuti contoh urutan goresan"
+  },
+  {
+    "id_materi": 5,
+    "id_pelajaran": 2,
+    "kategori": "huruf",
+    "judul": "Vokal O",
+    "karakter": "ㅗ",
+    "pelafalan": "o",
+    "arti": "Vokal dasar, seperti 'o' pada 'toko'",
+    "urutan_goresan": "Ikuti contoh urutan goresan"
+  },
+  {
+    "id_materi": 6,
+    "id_pelajaran": 3,
+    "kategori": "huruf",
+    "judul": "Vokal YO",
+    "karakter": "ㅛ",
+    "pelafalan": "yo",
+    "arti": "Vokal dasar, seperti 'yo' pada 'yoyo'",
+    "urutan_goresan": "Ikuti contoh urutan goresan"
+  },
+  {
+    "id_materi": 7,
+    "id_pelajaran": 3,
+    "kategori": "huruf",
+    "judul": "Vokal U",
+    "karakter": "ㅜ",
+    "pelafalan": "u",
+    "arti": "Vokal dasar, seperti 'u' pada 'buku'",
+    "urutan_goresan": "Ikuti contoh urutan goresan"
+  },
+  {
+    "id_materi": 8,
+    "id_pelajaran": 3,
+    "kategori": "huruf",
+    "judul": "Vokal YU",
+    "karakter": "ㅠ",
+    "pelafalan": "yu",
+    "arti": "Vokal dasar, seperti 'yu'",
+    "urutan_goresan": "Ikuti contoh urutan goresan"
+  },
+  {
+    "id_materi": 9,
+    "id_pelajaran": 3,
+    "kategori": "huruf",
+    "judul": "Vokal EU",
+    "karakter": "ㅡ",
+    "pelafalan": "eu",
+    "arti": "Vokal dasar, seperti 'e' lemah, bibir datar",
+    "urutan_goresan": "Ikuti contoh urutan goresan"
+  },
+  {
+    "id_materi": 10,
+    "id_pelajaran": 3,
+    "kategori": "huruf",
+    "judul": "Vokal I",
+    "karakter": "ㅣ",
+    "pelafalan": "i",
+    "arti": "Vokal dasar, seperti 'i' pada 'ini'",
+    "urutan_goresan": "Ikuti contoh urutan goresan"
+  },
+  {
+    "id_materi": 11,
+    "id_pelajaran": 4,
+    "kategori": "huruf",
+    "judul": "Konsonan ㄱ",
+    "karakter": "ㄱ",
+    "pelafalan": "g/k",
+    "arti": "Konsonan dasar, bunyi mendekati g atau k",
+    "urutan_goresan": "Ikuti contoh urutan goresan"
+  },
+  {
+    "id_materi": 12,
+    "id_pelajaran": 4,
+    "kategori": "huruf",
+    "judul": "Konsonan ㄴ",
+    "karakter": "ㄴ",
+    "pelafalan": "n",
+    "arti": "Konsonan dasar, bunyi n",
+    "urutan_goresan": "Ikuti contoh urutan goresan"
+  },
+  {
+    "id_materi": 13,
+    "id_pelajaran": 4,
+    "kategori": "huruf",
+    "judul": "Konsonan ㄷ",
+    "karakter": "ㄷ",
+    "pelafalan": "d/t",
+    "arti": "Konsonan dasar, bunyi mendekati d atau t",
+    "urutan_goresan": "Ikuti contoh urutan goresan"
+  },
+  {
+    "id_materi": 14,
+    "id_pelajaran": 4,
+    "kategori": "huruf",
+    "judul": "Konsonan ㄹ",
+    "karakter": "ㄹ",
+    "pelafalan": "r/l",
+    "arti": "Konsonan dasar, bunyi antara r dan l",
+    "urutan_goresan": "Ikuti contoh urutan goresan"
+  },
+  {
+    "id_materi": 15,
+    "id_pelajaran": 4,
+    "kategori": "huruf",
+    "judul": "Konsonan ㅁ",
+    "karakter": "ㅁ",
+    "pelafalan": "m",
+    "arti": "Konsonan dasar, bunyi m",
+    "urutan_goresan": "Ikuti contoh urutan goresan"
+  },
+  {
+    "id_materi": 16,
+    "id_pelajaran": 4,
+    "kategori": "huruf",
+    "judul": "Konsonan ㅂ",
+    "karakter": "ㅂ",
+    "pelafalan": "b/p",
+    "arti": "Konsonan dasar, bunyi mendekati b atau p",
+    "urutan_goresan": "Ikuti contoh urutan goresan"
+  },
+  {
+    "id_materi": 17,
+    "id_pelajaran": 4,
+    "kategori": "huruf",
+    "judul": "Konsonan ㅅ",
+    "karakter": "ㅅ",
+    "pelafalan": "s",
+    "arti": "Konsonan dasar, bunyi s",
+    "urutan_goresan": "Ikuti contoh urutan goresan"
+  },
+  {
+    "id_materi": 18,
+    "id_pelajaran": 4,
+    "kategori": "huruf",
+    "judul": "Konsonan ㅇ",
+    "karakter": "ㅇ",
+    "pelafalan": "ng",
+    "arti": "Konsonan dasar, diam di awal, ng di akhir suku kata",
+    "urutan_goresan": "Ikuti contoh urutan goresan"
+  },
+  {
+    "id_materi": 19,
+    "id_pelajaran": 4,
+    "kategori": "huruf",
+    "judul": "Konsonan ㅈ",
+    "karakter": "ㅈ",
+    "pelafalan": "j",
+    "arti": "Konsonan dasar, bunyi j",
+    "urutan_goresan": "Ikuti contoh urutan goresan"
+  },
+  {
+    "id_materi": 20,
+    "id_pelajaran": 4,
+    "kategori": "huruf",
+    "judul": "Konsonan ㅊ",
+    "karakter": "ㅊ",
+    "pelafalan": "ch",
+    "arti": "Konsonan dasar, bunyi ch",
+    "urutan_goresan": "Ikuti contoh urutan goresan"
+  },
+  {
+    "id_materi": 21,
+    "id_pelajaran": 4,
+    "kategori": "huruf",
+    "judul": "Konsonan ㅋ",
+    "karakter": "ㅋ",
+    "pelafalan": "k",
+    "arti": "Konsonan dasar, bunyi k kuat",
+    "urutan_goresan": "Ikuti contoh urutan goresan"
+  },
+  {
+    "id_materi": 22,
+    "id_pelajaran": 4,
+    "kategori": "huruf",
+    "judul": "Konsonan ㅌ",
+    "karakter": "ㅌ",
+    "pelafalan": "t",
+    "arti": "Konsonan dasar, bunyi t kuat",
+    "urutan_goresan": "Ikuti contoh urutan goresan"
+  },
+  {
+    "id_materi": 23,
+    "id_pelajaran": 4,
+    "kategori": "huruf",
+    "judul": "Konsonan ㅍ",
+    "karakter": "ㅍ",
+    "pelafalan": "p",
+    "arti": "Konsonan dasar, bunyi p kuat",
+    "urutan_goresan": "Ikuti contoh urutan goresan"
+  },
+  {
+    "id_materi": 24,
+    "id_pelajaran": 4,
+    "kategori": "huruf",
+    "judul": "Konsonan ㅎ",
+    "karakter": "ㅎ",
+    "pelafalan": "h",
+    "arti": "Konsonan dasar, bunyi h",
+    "urutan_goresan": "Ikuti contoh urutan goresan"
+  }
+]
